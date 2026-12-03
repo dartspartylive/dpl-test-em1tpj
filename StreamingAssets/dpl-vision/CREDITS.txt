@@ -1,0 +1,10 @@
+Darts Party Live - camera scoring (beta) model and runtime credits
+
+dart_tips_*.onnx: dart-tip heatmap model (YOLOX-Nano based, Apache-2.0 YOLOX code) trained on
+procedurally generated synthetic dartboard images plus the DeepDarts dataset.
+DeepDarts dataset: W. McNally, P. Walters, K. Vats, A. Wong, J. McPhee,
+"DeepDarts: Modeling Keypoints as Objects for Automatic Scorekeeping in Darts using a Single Camera",
+IEEE DataPort, DOI 10.21227/05e7-xs69, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Changes: images were cropped/rectified and used to train a new model; the dataset itself is not redistributed.
+
+onnxruntime-web 1.31.1 (c) Microsoft Corporation, MIT License - see onnxruntime-web-LICENSE.txt.
