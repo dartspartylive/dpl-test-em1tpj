@@ -1,1 +1,1 @@
-{"file": "dart_tips_main_50k_mix_ep35.onnx", "tag": "main_50k_mix-ep35 best (20 Dec; DeepDarts real test: bed 79%, all darts right 54%)"}
+{"file": "dart_tips_ft_20dec_v1.onnx", "tag": "ft_20dec_v1 (fine-tuned from ep35 on Lewis 20 Dec Omni videos; 20 Dec held-out: bed 50%, visits all right 1/11)"}
