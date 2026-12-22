@@ -79,12 +79,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/b28b7be154bca014da83dd00b606332c.loader.js";
+      var loaderUrl = buildUrl + "/4d141764ec65f98fbb3296c47eb5fa3d.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/baa516f63a278393ca0151b968d7e43c.data",
+        dataUrl: buildUrl + "/7fead7da215be6c729d90cf35e5ee6f2.data",
         frameworkUrl: buildUrl + "/d64f6f5519754f6ce072e6b90b6ad937.framework.js",
-        codeUrl: buildUrl + "/0b73032130d7295a6888200aeb73a9b1.wasm",
+        codeUrl: buildUrl + "/d94282d3bf4c9559b62641423ef62bb1.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Darts Party Live",
         productName: "Darts Party Live!",
@@ -94,8 +94,8 @@
 
       // Stream-reassemble chunked Unity .data bundle (keeps every file <= 50 MiB for GitHub Pages with zero extra RAM).
       (function () {
-        var dataParts = ["Build/baa516f63a278393ca0151b968d7e43c.data.part00", "Build/baa516f63a278393ca0151b968d7e43c.data.part01", "Build/baa516f63a278393ca0151b968d7e43c.data.part02", "Build/baa516f63a278393ca0151b968d7e43c.data.part03", "Build/baa516f63a278393ca0151b968d7e43c.data.part04", "Build/baa516f63a278393ca0151b968d7e43c.data.part05", "Build/baa516f63a278393ca0151b968d7e43c.data.part06"];
-        var dataTotalBytes = 341886589;
+        var dataParts = ["Build/7fead7da215be6c729d90cf35e5ee6f2.data.part00", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part01", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part02", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part03", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part04", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part05", "Build/7fead7da215be6c729d90cf35e5ee6f2.data.part06"];
+        var dataTotalBytes = 341886621;
         var dataUrl = config.dataUrl;
         var origFetch = window.fetch.bind(window);
         window.fetch = function (input, init) {
@@ -119,22 +119,18 @@
                     controller.enqueue(step.value);
                   });
                 }
-                return next().catch(function (err) { controller.error(err); });
+                return next();
               }
             });
-            var res = new Response(stream, {
+            return Promise.resolve(new Response(stream, {
               status: 200,
-              headers: {
-                "Content-Type": "application/octet-stream",
-                "Content-Length": String(dataTotalBytes)
-              }
-            });
-            try { Object.defineProperty(res, "url", { value: new URL(dataUrl, window.location.href).href }); } catch (e) {}
-            return Promise.resolve(res);
+              headers: { "Content-Type": "application/octet-stream", "Content-Length": String(dataTotalBytes) }
+            }));
           }
           return origFetch(input, init);
         };
       })();
+
 
       var script = document.createElement("script");
       script.src = loaderUrl;
