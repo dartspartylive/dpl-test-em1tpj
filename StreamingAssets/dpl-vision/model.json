@@ -1,5 +1,5 @@
 {
-  "file": "dart_tips_ft_20dec_v1.onnx",
-  "file640": "dart_tips_ft_20dec_v1_640.onnx",
-  "tag": "ft_20dec_v1 (416/640 + tip-trace + assisted)"
+  "file": "dart_tips_ft_20dec_v2_416.onnx",
+  "file640": "dart_tips_ft_20dec_v2_640.onnx",
+  "tag": "ft_20dec_v2 (416/640 + tip-trace + assisted)"
 }
