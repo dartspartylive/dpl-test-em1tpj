@@ -79,12 +79,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/fef48b7a68239ec29affb1c927a9084c.loader.js";
+      var loaderUrl = buildUrl + "/ca1c270fc564957650d8001ac7014a42.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/62669a6ae2aeb6a0185cb95d72da005b.data",
+        dataUrl: buildUrl + "/30e812ae2374fc0cc510c9a00cda5a9d.data",
         frameworkUrl: buildUrl + "/924feb808780b8ae6d652130323a8d04.framework.js",
-        codeUrl: buildUrl + "/859c9b956b7f9585f53688ec2d714223.wasm",
+        codeUrl: buildUrl + "/fd3a7c12cce00bf1a7fbaa4c5558e68f.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "Darts Party Live",
         productName: "Darts Party Live!",
@@ -94,8 +94,8 @@
 
       // Stream-reassemble chunked Unity .data bundle (keeps every file <= 50 MiB for GitHub Pages with zero extra RAM).
       (function () {
-        var dataParts = ["Build/62669a6ae2aeb6a0185cb95d72da005b.data.part00","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part01","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part02","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part03","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part04","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part05","Build/62669a6ae2aeb6a0185cb95d72da005b.data.part06"];
-        var dataTotalBytes = 352462268;
+        var dataParts = ["Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part00","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part01","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part02","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part03","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part04","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part05","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part06"];
+        var dataTotalBytes = 352413136;
         var dataUrl = config.dataUrl;
         var origFetch = window.fetch.bind(window);
         window.fetch = function (input, init) {
