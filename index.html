@@ -82,7 +82,7 @@
       var loaderUrl = buildUrl + "/ca1c270fc564957650d8001ac7014a42.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/30e812ae2374fc0cc510c9a00cda5a9d.data",
+        dataUrl: buildUrl + "/c8ed2f856cbb93d9f06ea041c688ec43.data",
         frameworkUrl: buildUrl + "/924feb808780b8ae6d652130323a8d04.framework.js",
         codeUrl: buildUrl + "/fd3a7c12cce00bf1a7fbaa4c5558e68f.wasm",
         streamingAssetsUrl: "StreamingAssets",
@@ -94,8 +94,8 @@
 
       // Stream-reassemble chunked Unity .data bundle (keeps every file <= 50 MiB for GitHub Pages with zero extra RAM).
       (function () {
-        var dataParts = ["Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part00","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part01","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part02","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part03","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part04","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part05","Build/30e812ae2374fc0cc510c9a00cda5a9d.data.part06"];
-        var dataTotalBytes = 352413136;
+        var dataParts = ["Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part00","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part01","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part02","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part03","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part04","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part05","Build/c8ed2f856cbb93d9f06ea041c688ec43.data.part06"];
+        var dataTotalBytes = 352413219;
         var dataUrl = config.dataUrl;
         var origFetch = window.fetch.bind(window);
         window.fetch = function (input, init) {
